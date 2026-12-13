@@ -460,7 +460,7 @@ Earlier experiments and project iterations, all **🔒 Private**. This inventory
 | [insurstaq-plugins](https://github.com/KarmSakha/insurstaq-plugins) | InsurStaq Guard plugins for Claude Code, Codex, Cursor and VS Code: check your coding agent&#x27;s changes with InsurStaq on your Mac (security metadata only, never source code). | Shell |
 | [karmsakha-web-intelligence](https://github.com/KarmSakha/karmsakha-web-intelligence) | Public web-intelligence repository; README links to the project homepage. | Documentation |
 | [karmx-agent](https://github.com/KarmSakha/karmx-agent) | Terminal coding agent with context retrieval, prompt enhancement, browser preview, and configurable models. | Rust |
-| [mac-game-porter](https://github.com/KarmSakha/mac-game-porter) | Mac Game Porter turns Windows games into Mac apps on Apple silicon. Free and open source, with controller settings, custom icons and a visual setup guide. | Rust |
+| [mac-game-porter](https://github.com/KarmSakha/mac-game-porter) | SiyaFox (formerly Mac Game Porter) lets you play compatible Windows games on Mac. Free and open source for Apple silicon and macOS 14+, with controller setup and a signed, notarized download. | Python |
 | [Nex-N2.5-mini-Mixed-Q2Q3-128K-GGUF](https://github.com/KarmSakha/Nex-N2.5-mini-Mixed-Q2Q3-128K-GGUF) | Community quantization, deployment recipes, and documented evaluation tradeoffs. | Documentation |
 | [oauth-cimd-fixtures](https://github.com/KarmSakha/oauth-cimd-fixtures) | Static OAuth client metadata documents used as test fixtures. | Documentation |
 | [Qwen3.6-35B-A3B-Uncensored-Mixed-128K-GGUF](https://github.com/KarmSakha/Qwen3.6-35B-A3B-Uncensored-Mixed-128K-GGUF) | Community GGUF quantization pipelines and evaluation artifacts for 16 GB GPU experiments. | PowerShell |
@@ -486,7 +486,7 @@ Earlier experiments and project iterations, all **🔒 Private**. This inventory
 
 </details>
 
-<sub>Public repository inventory refreshed 2026-12-12 UTC. Languages are repository metadata, not proficiency scores.</sub>
+<sub>Public repository inventory refreshed 2026-12-13 UTC. Languages are repository metadata, not proficiency scores.</sub>
 
 <!-- PUBLIC-INDEX:END -->
 
